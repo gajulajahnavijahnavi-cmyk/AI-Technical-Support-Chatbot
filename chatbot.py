@@ -3,7 +3,8 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
 knowledge = [
-    "Python is a programming language used for AI and web development.",
+    "Python is a programming language used for software and web development.",
+    "AI stands for Artificial Intelligence. It enables machines to perform intelligent tasks.",
     "RAM is temporary memory used by a computer.",
     "CPU is the central processing unit of a computer.",
     "Machine learning allows computers to learn from data.",
